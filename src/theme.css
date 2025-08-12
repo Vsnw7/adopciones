@@ -1,0 +1,22 @@
+
+:root {
+  --ion-color-primary: #003b7a !important; /* Un azul vibrante */
+  --ion-color-primary-rgb: 0, 123, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0069d9;
+  --ion-color-primary-tint: #1a8bff;
+  --ion-background-color: #edf6ff; /* Un fondo muy claro */
+}
+
+
+ion-app ion-tab-bar {
+  --ion-tab-bar-background: #edf6ff !important; 
+  --ion-tab-bar-color: #515151; /* Texto e iconos no seleccionados */
+  --ion-tab-bar-color-selected: var(--ion-color-primary); /* El color del ícono seleccionado */
+}
+
+/* Para el título en el encabezado */
+ion-app ion-header ion-title {
+  color: #003b7a; /* Un color oscuro para el título */
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">adopciones</string>
+    <string name="title_activity_main">adopciones</string>
+    <string name="package_name">com.adopciones.app</string>
+    <string name="custom_url_scheme">com.adopciones.app</string>
+</resources>
